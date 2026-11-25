@@ -3,17 +3,18 @@ body{
 }
 
 
-div.containerind{
+div.container1{
     height: 100vh;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr ;
-    grid-template-rows: 10vh 10vh 150vh 10vh;
+    grid-template-rows: 10vh 10vh 75vh 75vh 10vh;
     row-gap: 10px;
     column-gap: 10px;
     grid-template-areas: 
     "hd nv nv"
     "rb rb rb"
-    "ar1 ar1 as"
+    "ar1 ar1 as1"
+    "ar1 ar1 as1"
     "fo fo fo";
 }
 
@@ -60,4 +61,31 @@ footer{
     border-radius: 20px;
     color: black;
     font-size: 24px;
+}
+
+/* allt nedaför är för cafee sidan */
+
+div.container2{
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    grid-template-rows: 10vh 10vh 150vh 10vh;
+    row-gap: 10px;
+    column-gap: 10px;
+    grid-template-areas: 
+    "hd nv nv"
+    "rb rb rb"
+    "im1 im1 im1"
+    "ar2 ar2 ar2"
+    "fo fo fo";
+}
+
+article{
+    grid-area: ar2;
+    background-color: coral;
+}
+
+div.img{
+    grid-area: im1;
+    background-color: darkgreen;
 }
