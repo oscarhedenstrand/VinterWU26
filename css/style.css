@@ -3,7 +3,7 @@ body{
 }
 
 
-div.container{
+div.containerind{
     height: 100vh;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr ;
@@ -13,7 +13,7 @@ div.container{
     grid-template-areas: 
     "hd nv nv"
     "rb rb rb"
-    "ar1 ar1 as1"
+    "ar1 ar1 as"
     "fo fo fo";
 }
 
