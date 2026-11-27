@@ -3,7 +3,7 @@ body{
 }
 
 
-div.container1{
+div.container-ind{
     height: 100vh;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr ;
@@ -11,10 +11,10 @@ div.container1{
     row-gap: 10px;
     column-gap: 10px;
     grid-template-areas: 
-    "hd nv nv"
-    "rb rb rb"
-    "ar1 ar1 as1"
-    "ar1 ar1 as1"
+    "hd nvind nvind"
+    "rbind rbind rbind"
+    "arind arind as"
+    "arind arind as"
     "fo fo fo";
 }
 
@@ -26,23 +26,23 @@ header{
     align-items: center;
 }
 
-nav{
-    grid-area: nv;
+.nav-ind{
+    grid-area: nvind;
     background-color: cadetblue;
 }
 
-div.rubrik{
-    grid-area: rb;
+div.rubrik-ind{
+    grid-area: rbind;
     background-color: lime;
 }
 
-article{
-    grid-area: ar1;
+.article-ind{
+    grid-area: arind;
     background-color: coral;
 }
 
 aside{
-    grid-area: as1;
+    grid-area: as;
     background-color: cornflowerblue;
 }
 
@@ -63,29 +63,93 @@ footer{
     font-size: 24px;
 }
 
+
+
+
+
 /* allt nedaför är för cafee sidan */
 
-div.container2{
+
+
+
+
+div.container-caf{
     height: 100vh;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr ;
-    grid-template-rows: 10vh 10vh 150vh 10vh;
+    grid-template-rows: 10vh 10vh 75vh 75vh 10vh;
     row-gap: 10px;
     column-gap: 10px;
-    grid-template-areas: 
-    "hd nv nv"
-    "rb rb rb"
-    "im1 im1 im1"
-    "ar2 ar2 ar2"
+    grid-template-areas:
+    "hd nvcaf nvcaf"
+    "rbcaf rbcaf rbcaf"
+    "imgcaf imgcaf imgcaf"
+    "arcaf arcaf arcaf"
     "fo fo fo";
 }
 
-article{
-    grid-area: ar2;
+.nav-caf{
+    grid-area: nvcaf;
+    background-color: cadetblue;
+}
+
+div.rubrik-caf{
+    grid-area: rbcaf;
+    background-color: lime;
+}
+
+div.img-caf{
+    grid-area: imgcaf;
+    background-color: cornflowerblue;
+}
+
+.article-caf{
+    grid-area: arcaf;
     background-color: coral;
 }
 
-div.img{
-    grid-area: im1;
-    background-color: darkgreen;
+
+
+
+
+/*ALLT UNDER DETTA ÄR "FÖR OM" OSS FLIKEN*/ 
+
+
+
+
+
+div.container-omo{
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    grid-template-rows: 10vh 10vh 75vh 75vh 10vh;
+    row-gap: 10px;
+    column-gap: 10px;
+    grid-template-areas:
+    "hd nvomo nvomo"
+    "rbomo rbomo rbomo"
+    "aromo aromo aromo"
+    "imgomo imgomo imgomo"
+    "fo fo fo";
 }
+
+.nav-omo{
+    grid-area: nvomo;
+    background-color: cadetblue;
+}
+
+div.rubrik-omo{
+    grid-area: rbomo;
+    background-color: lime;
+}
+
+.article-omo{
+    grid-area: aromo;
+    background-color: coral;
+}
+
+div.img-omo{
+    grid-area: imgomo;
+    background-color: cornflowerblue;
+}
+
