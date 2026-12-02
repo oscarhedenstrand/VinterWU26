@@ -1,5 +1,6 @@
 body{
     margin: 10px;
+    background-color: #2785A7;
 }
 
 
@@ -8,8 +9,8 @@ div.container-ind{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr ;
     grid-template-rows: 10vh 10vh 75vh 75vh 10vh;
-    row-gap: 10px;
-    column-gap: 10px;
+    row-gap: 15px;
+    column-gap: 15px;
     grid-template-areas: 
     "hd nvind nvind"
     "rbind rbind rbind"
@@ -21,43 +22,52 @@ div.container-ind{
 header{
     display: flex;
     grid-area: hd;
-    background-color: aqua;
+    background-color: white;
+    border-radius: 15px;
     justify-content: space-around;
     align-items: center;
 }
 
 .nav-ind{
     grid-area: nvind;
-    background-color: cadetblue;
+    background-color: white;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
 }
 
 div.rubrik-ind{
     grid-area: rbind;
-    background-color: lime;
+    background-color: white;
+    border-radius: 15px;
 }
 
 .article-ind{
     grid-area: arind;
-    background-color: coral;
+    background-color: white;
+    border-radius: 15px;
 }
 
 aside{
     grid-area: as;
-    background-color: cornflowerblue;
+    background-color: white;
+    border-radius: 15px;
 }
 
 footer{
     grid-area: fo;
-    background-color: yellow;
+    background-color: white;
+    border-radius:15px 15px 0 0;
 }
 
 .button{
-    background-color: #1D5F7D;
+    background-color: #2785A7;
     text-decoration: none;
     padding: 15px 30px;
-    border: solid 5px #1D5F7D;
-    border-bottom: 10px solid #323C4F;
-    border-top: 5px solid #1C8787;
+    border: solid 5px #2785A7;
+    border-bottom: 10px solid #1D647D;
+    border-top: 5px solid #68AAC1;
     border-radius: 20px;
     color: black;
     font-size: 24px;
@@ -90,22 +100,29 @@ div.container-caf{
 
 .nav-caf{
     grid-area: nvcaf;
-    background-color: cadetblue;
+    background-color: white;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
 }
 
 div.rubrik-caf{
     grid-area: rbcaf;
-    background-color: lime;
+    background-color: white;
+    border-radius: 15px;
 }
 
 div.img-caf{
     grid-area: imgcaf;
-    background-color: cornflowerblue;
+    background-color: white;
+    border-radius: 15px;
 }
 
 .article-caf{
     grid-area: arcaf;
-    background-color: coral;
+    background-color: white;
+    border-radius: 15px;
 }
 
 
@@ -135,21 +152,28 @@ div.container-omo{
 
 .nav-omo{
     grid-area: nvomo;
-    background-color: cadetblue;
+    background-color: white;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
 }
 
 div.rubrik-omo{
     grid-area: rbomo;
-    background-color: lime;
+    background-color: white;
+    border-radius: 15px;
 }
 
 .article-omo{
     grid-area: aromo;
-    background-color: coral;
+    background-color: white;
+    border-radius: 15px;
 }
 
 div.img-omo{
     grid-area: imgomo;
-    background-color: cornflowerblue;
+    background-color: white;
+    border-radius: 15px;
 }
 
