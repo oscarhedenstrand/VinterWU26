@@ -129,7 +129,7 @@ div.img-caf{
 
 
 
-/*ALLT UNDER DETTA ÄR "FÖR OM" OSS FLIKEN*/ 
+/*ALLT UNDER DETTA ÄR FÖR "OM OSS" FLIKEN*/ 
 
 
 
@@ -169,6 +169,53 @@ div.rubrik-omo{
     grid-area: aromo;
     background-color: white;
     border-radius: 15px;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+
+.card{
+    background: white;
+    width: 270px;
+    margin: 10px;
+    border-radius: 15px;
+}
+
+.card-image{
+    height: 170px;
+    margin-bottom: 15px;
+    background-size: cover;
+    border-radius: 15px 15px 0 0;
+}
+
+.car-1{
+    background-image: url(../img/Michelle_Obama_2013_official_portrait.jpg);
+}
+
+.car-2{
+    background-image: url(../img/billclinton.avif);
+}
+
+.car-3{
+    background-image: url(../img/Barack-Obama-2012.webp);
+}
+
+.card p{
+    padding: 10px;
+
+}
+
+.card a{
+    background-color: black;
+    color: white;
+    padding: 15px 20px;
+    display: block;
+    text-align: center;
+    margin: 20px 50px;
 }
 
 div.img-omo{
