@@ -83,7 +83,7 @@ div.container-caf{
     height: 100vh;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr ;
-    grid-template-rows: 10vh 10vh 75vh 75vh 10vh;
+    grid-template-rows: 10vh 10vh 75vh 45vh 10vh;
     row-gap: 10px;
     column-gap: 10px;
     grid-template-areas:
@@ -113,14 +113,19 @@ div.img-caf{
     grid-area: imgcaf;
     background-color: white;
     border-radius: 15px;
+    background-image: url(../img/cafe.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
 }
 
 .article-caf{
     grid-area: arcaf;
     background-color: white;
     border-radius: 15px;
+    display: flex;
+    justify-content: space-around;
 }
-
 
 
 
