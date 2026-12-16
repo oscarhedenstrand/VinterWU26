@@ -8,7 +8,7 @@ div.container-ind{
     height: 100vh;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr ;
-    grid-template-rows: 10vh 10vh 45vh 45vh 10vh;
+    grid-template-rows: 10vh 10vh 55vh 55vh 10vh;
     row-gap: 15px;
     column-gap: 15px;
     grid-template-areas: 
@@ -51,6 +51,12 @@ div.rubrik-ind{
 
 div.wow-text{
     display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.wow-text p{
+    max-width: 30%;
 }
 
 aside{
@@ -113,7 +119,7 @@ div.img-caf{
     grid-area: imgcaf;
     background-color: white;
     border-radius: 15px;
-    background-image: url(../img/cafe.jpg);
+    background-image: url(../img/C-28XJpCMWATIPW3B__LVmB6JNRnIul_wiQ-93Lihfu3bvxS5OWQwmLp5x6T_qEE9x0s-ZKi8NE67RaeDXlalJvPC1fp1qgdlluhTrRMfDKMzVsLNH6ldfgh1n4kfuyYnGPOYNpxMNgL3epb1GovDIKTwHK9470ekJh2i8Bj6qA.jpeg);
     background-repeat: no-repeat;
     background-size: cover;
     
@@ -180,7 +186,7 @@ div.rubrik-omo{
 }
 
 .card{
-    background: white;
+    background: rgb(255, 255, 255);
     width: 270px;
     margin: 10px;
     border-radius: 15px;
@@ -229,6 +235,7 @@ div.img-omo{
 
 /* Generell användning*/ 
 
+
 .center{
     text-align: center;
 }
@@ -249,3 +256,21 @@ div.img-omo{
     color: black;
     font-size: 24px;
 }
+
+.button:hover{
+    background-color: #6D6D6D;
+    text-decoration: none;
+    padding: 15px 30px;
+    border: solid 5px #6D6D6D;
+    border-bottom: 10px solid #515151;
+    border-top: 5px solid #999999;
+    border-radius: 20px;
+    color: black;
+    font-size: 24px;
+    transition: 200ms;
+}
+
+.font{
+    font-family: "Tauri", sans-serif;
+}
+
